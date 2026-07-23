@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>課堂案例庫｜短影音招生 AI 工作流程・建國科技大學專場</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Oswald:wght@500;600;700&display=swap');
+:root{--bg:#08080a;--ink:#fff;--muted:#9a9aa2;--dim:#6a6a72;--red:#E4002B;--red-soft:#ff3355;--red-deep:#a80020;--card:#141417;--line:#2a2a31;--green:#3ddc84}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:"Noto Sans TC","PingFang TC",sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:40px 28px 90px}
+
+/* header */
+.top{display:flex;align-items:center;justify-content:space-between;margin-bottom:34px;flex-wrap:wrap;gap:16px}
+.logo{display:flex;align-items:center;gap:11px}
+.logo .mark{width:36px;height:36px;background:var(--red);border-radius:8px;display:flex;align-items:center;justify-content:center;font-family:Oswald;font-weight:700;font-size:23px}
+.logo b{font-family:Oswald;letter-spacing:2px;font-size:16px;display:block}
+.logo span{font-size:10px;color:var(--muted);letter-spacing:5px}
+.deckbtn{display:inline-flex;align-items:center;gap:10px;background:var(--red);font-weight:700;font-size:16px;padding:13px 26px;border-radius:9px;box-shadow:0 8px 30px rgba(228,0,43,.35);transition:.15s}
+.deckbtn:hover{transform:translateY(-2px)}
+
+h1{font-size:44px;font-weight:900;line-height:1.15}
+h1 .r{color:var(--red)}
+.sub{color:var(--muted);margin-top:10px;font-size:16px}
+
+/* section nav */
+.nav{position:sticky;top:0;background:rgba(8,8,10,.92);backdrop-filter:blur(8px);z-index:9;display:flex;gap:8px;padding:14px 0;margin:26px 0 8px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.nav a{font-size:14px;font-weight:700;padding:8px 16px;border-radius:999px;border:1px solid var(--line);color:#d5d5db;transition:.15s}
+.nav a:hover{border-color:var(--red);color:#fff}
+.nav a.bad{border-color:var(--red-deep);color:var(--red-soft)}
+
+section{margin-top:44px}
+.sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:6px}
+.sec-head .kick{font-family:Oswald;font-weight:600;letter-spacing:3px;font-size:13px;color:var(--red);text-transform:uppercase}
+h2{font-size:30px;font-weight:900}
+.sec-note{color:var(--muted);font-size:15px;margin-bottom:18px}
+.sec-note b{color:var(--red-soft)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+.vid{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:18px 20px;display:block;transition:.15s;position:relative}
+.vid:hover{border-color:var(--red);transform:translateY(-2px)}
+.vid .t{font-size:17px;font-weight:700;line-height:1.4}
+.vid .m{margin-top:8px;font-size:13px;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.badge{display:inline-block;font-size:11.5px;font-weight:700;padding:3px 10px;border-radius:6px;letter-spacing:.5px}
+.badge.views{background:rgba(228,0,43,.16);color:var(--red-soft)}
+.badge.plat{background:rgba(255,255,255,.07);color:#c9c9d0}
+.badge.live{background:rgba(61,220,132,.13);color:var(--green)}
+.vid .arrow{position:absolute;right:16px;top:16px;color:var(--dim);font-family:Oswald;font-size:14px}
+.vid:hover .arrow{color:var(--red)}
+
+.callout{background:linear-gradient(90deg,#1a0e11,#0e0c0d);border:1px solid var(--red-deep);border-radius:13px;padding:18px 24px;margin:16px 0 6px;font-size:16px}
+.callout b{color:var(--red-soft)}
+
+.divider{height:1px;background:var(--line);margin:50px 0 0}
+footer{margin-top:56px;color:var(--dim);font-size:13px;text-align:center;font-family:Oswald;letter-spacing:2px}
+@media (max-width:640px){h1{font-size:32px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="top">
+  <div class="logo"><div class="mark">P</div><div><b>PERFECT TREND</b><span>原創課程</span></div></div>
+  <a class="deckbtn" href="index.html">▶ 開啟課程簡報</a>
+</div>
+
+<h1>課堂案例庫 <span class="r">CASE LIBRARY</span></h1>
+<div class="sub">短影音招生 AI 工作流程・建國科技大學專場｜點卡片直接開影片，觀看數以現場即時數字為準</div>
+
+<div class="nav">
+  <a href="#bad" class="bad">🚫 反面教材</a>
+  <a href="#eng">🔧 工程實作</a>
+  <a href="#beauty">💇 美容餐飲</a>
+  <a href="#life">🎒 一日生活</a>
+  <a href="#uni">🎓 大學正面案例</a>
+  <a href="#read">📄 延伸閱讀</a>
+</div>
+
+<!-- ============ 反面教材 ============ -->
+<section id="bad">
+  <div class="sec-head"><span class="kick">Part 1 — What NOT to do</span><h2>🚫 反面教材：傳統招生影片</h2></div>
+  <div class="sec-note">橫式・數分鐘起跳・無 Hook・拍給學校自己看。<b>觀看數為實查數字</b>，對比後面短影片的量級落差就是今天的課。</div>
+  <div class="grid">
+    <a class="vid" href="https://www.youtube.com/watch?v=5htOxyb-yS0" target="_blank"><div class="t">中臺科技大學 官方簡介</div><div class="m"><span class="badge plat">YouTube</span><span class="badge plat">13:21</span><span class="badge views">411 次觀看</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=efuEh5WdLsw" target="_blank"><div class="t">台科大 四技申請入學說明會</div><div class="m"><span class="badge plat">YouTube</span><span class="badge plat">15:09</span><span class="badge views">606 次觀看</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=KMGTIikq7QE" target="_blank"><div class="t">北科大 2024 中文簡介</div><div class="m"><span class="badge plat">YouTube</span><span class="badge plat">10:42</span><span class="badge views">2,176 次觀看</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=vzFA3QEm2R4" target="_blank"><div class="t">台大 招生形象片「未來大學」</div><div class="m"><span class="badge plat">YouTube</span><span class="badge plat">7:07</span><span class="badge views">11,459 次觀看</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=ygqCSUpc0Cs" target="_blank"><div class="t">台大 2024 新版形象片</div><div class="m"><span class="badge plat">YouTube</span><span class="badge plat">5:09</span><span class="badge views">39,630 次觀看</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=t-wzD2InTFk" target="_blank"><div class="t">南華大學 招生影片</div><div class="m"><span class="badge plat">YouTube</span><span class="badge plat">6:01</span><span class="badge views">3,594 次觀看</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=0z3QuktLZTs" target="_blank"><div class="t">長榮大學 2024 招生宣傳</div><div class="m"><span class="badge plat">YouTube</span><span class="badge plat">2:02</span><span class="badge views">2,478 次觀看</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=EE7O31KoG60" target="_blank"><div class="t">中正大學 招生影片</div><div class="m"><span class="badge plat">YouTube</span><span class="badge plat">3:04</span><span class="badge views">3,141 次觀看</span></div><span class="arrow">↗</span></a>
+  </div>
+  <div class="callout">💬 課堂金句：官方片拍給「學校自己」看，短影音拍給「考生」看。<b>連台大招牌都救不了 7 分鐘的形象片。</b></div>
+</section>
+
+<!-- ============ 工程實作 ============ -->
+<section id="eng">
+  <div class="sec-head"><span class="kick">Part 2 — Process is King</span><h2>🔧 工程實作類短影片</h2></div>
+  <div class="sec-note">火花、金屬、修復、成品誕生——<b>工程學院的天生武器</b>。對應簡報「實作金礦」。</div>
+  <div class="grid">
+    <a class="vid" href="https://www.youtube.com/shorts/we347PFA42A" target="_blank"><div class="t">焊接火花像煙火</div><div class="m"><span class="badge plat">Shorts</span><span class="badge live">現場看數字</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/yMvjZ177rwk" target="_blank"><div class="t">百萬火花慢動作</div><div class="m"><span class="badge plat">Shorts</span><span class="badge live">現場看數字</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/pqv99RF1koY" target="_blank"><div class="t">焊接 POV 完美熔接</div><div class="m"><span class="badge plat">Shorts</span><span class="badge live">現場看數字</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/GEGZ-z5Gn4o" target="_blank"><div class="t">鋁件 CNC 加工高光時刻</div><div class="m"><span class="badge plat">Shorts</span><span class="badge live">現場看數字</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/M1QjvV9N2UE" target="_blank"><div class="t">五軸 CNC 銑黃銅</div><div class="m"><span class="badge plat">Shorts</span><span class="badge live">現場看數字</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/23Ahjcc4o1o" target="_blank"><div class="t">生鏽金屬修復變身</div><div class="m"><span class="badge plat">Shorts</span><span class="badge live">現場看數字</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/SqKyGwMRCNs" target="_blank"><div class="t">古董扳手修復 before / after</div><div class="m"><span class="badge plat">Shorts</span><span class="badge live">現場看數字</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/__ugbz5f3VI" target="_blank"><div class="t">500 片刮鬍刀片鍛成大馬士革獵刀</div><div class="m"><span class="badge plat">Shorts</span><span class="badge live">現場看數字</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/ZxfQjaxwAfI" target="_blank"><div class="t">軸承鋼珠鍛造利刃</div><div class="m"><span class="badge plat">Shorts</span><span class="badge live">現場看數字</span></div><span class="arrow">↗</span></a>
+  </div>
+</section>
+
+<!-- ============ 美容餐飲 ============ -->
+<section id="beauty">
+  <div class="sec-head"><span class="kick">Part 3 — Before / After</span><h2>💇 美容・餐飲實作類短影片</h2></div>
+  <div class="sec-note">前後對比 + 過程療癒——<b>生活科技學院（美容/觀光餐旅）的主場</b>。</div>
+  <div class="grid">
+    <a class="vid" href="https://www.youtube.com/shorts/6PMcEUJ4J7w" target="_blank"><div class="t">髮型改造 W8 FOR THE RESULT</div><div class="m"><span class="badge plat">Shorts</span><span class="badge live">現場看數字</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/0IealI8Nx-w" target="_blank"><div class="t">髮型改造 before-after</div><div class="m"><span class="badge plat">Shorts</span><span class="badge live">現場看數字</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/br4X9XNgqEg" target="_blank"><div class="t">最療癒理髮改造</div><div class="m"><span class="badge plat">Shorts</span><span class="badge live">現場看數字</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/IckR0eMSuDM" target="_blank"><div class="t">美妝 before &amp; after</div><div class="m"><span class="badge plat">Shorts</span><span class="badge live">現場看數字</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/CNeCrqX-xoA" target="_blank"><div class="t">玻璃肌軟霧妝前後對比</div><div class="m"><span class="badge plat">Shorts</span><span class="badge live">現場看數字</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/TcAYCdRFGHs" target="_blank"><div class="t">貝殼美甲製作過程</div><div class="m"><span class="badge plat">Shorts</span><span class="badge live">現場看數字</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/3LewcO4fmkE" target="_blank"><div class="t">美甲過程教學</div><div class="m"><span class="badge plat">Shorts</span><span class="badge live">現場看數字</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/nqtSYskeYW8" target="_blank"><div class="t">咖啡拉花 Rosetta + 漂浮愛心</div><div class="m"><span class="badge plat">Shorts</span><span class="badge live">現場看數字</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/dJzigm4JaJM" target="_blank"><div class="t">星級飯店甜點擺盤</div><div class="m"><span class="badge plat">Shorts</span><span class="badge live">現場看數字</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/F9ebyL4wWm4" target="_blank"><div class="t">大理石巧克力蛋糕裝飾</div><div class="m"><span class="badge plat">Shorts</span><span class="badge live">現場看數字</span></div><span class="arrow">↗</span></a>
+  </div>
+</section>
+
+<!-- ============ 一日生活 ============ -->
+<section id="life">
+  <div class="sec-head"><span class="kick">Part 4 — A Day in the Life</span><h2>🎒 一日生活類短影片</h2></div>
+  <div class="sec-note">「跟拍一個學生的一天」——<b>每個系都能立刻複製的格式</b>。對應簡報六大支柱。</div>
+  <div class="grid">
+    <a class="vid" href="https://www.youtube.com/shorts/rl7kgNOV3UI" target="_blank"><div class="t">土木系學生的一天（Cardiff）</div><div class="m"><span class="badge plat">Shorts</span><span class="badge live">現場看數字</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/p4S4t7sng6Y" target="_blank"><div class="t">機械系五年級生的一天</div><div class="m"><span class="badge plat">Shorts</span><span class="badge live">現場看數字</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/g7OQtd1A0C0" target="_blank"><div class="t">機械系學生的一天（帝國理工）</div><div class="m"><span class="badge plat">Shorts</span><span class="badge live">現場看數字</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/kFqn2ykjndQ" target="_blank"><div class="t">護理系學生的一天</div><div class="m"><span class="badge plat">Shorts</span><span class="badge live">現場看數字</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/3I0m8MEj2DY" target="_blank"><div class="t">護理系急診實習的一天</div><div class="m"><span class="badge plat">Shorts</span><span class="badge live">現場看數字</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/PmbGQIttvR4" target="_blank"><div class="t">大學生的一天（USC 時間戳快剪）</div><div class="m"><span class="badge plat">Shorts</span><span class="badge live">現場看數字</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.tiktok.com/@lifeattiktok/video/7135058950843534593" target="_blank"><div class="t">TikTok 實習生的一天（紐約辦公室）</div><div class="m"><span class="badge plat">TikTok</span><span class="badge live">現場看數字</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=YdiWTYkY1uY" target="_blank"><div class="t">日本上班族的一天（Paolo fromTOKYO）</div><div class="m"><span class="badge plat">YouTube</span><span class="badge views">約 1,700 萬觀看</span></div><span class="arrow">↗</span></a>
+  </div>
+  <div class="callout">💬 手法拆解：跟拍「素人學生」而不是拍老師自己；制服/場景 1 秒標明身分；時間戳快剪。</div>
+</section>
+
+<!-- ============ 大學正面案例 ============ -->
+<section id="uni">
+  <div class="sec-head"><span class="kick">Part 5 — Who's Winning</span><h2>🎓 大學把短影音做起來的案例</h2></div>
+  <div class="sec-note">國際大學已經在跑，台灣科系賽道還沒人跑——<b>誰先做誰贏</b>。</div>
+  <div class="grid">
+    <a class="vid" href="https://www.instagram.com/usc.edu.tw/" target="_blank"><div class="t">實踐大學 官方 IG（招生組自營）</div><div class="m"><span class="badge plat">Instagram</span><span class="badge live">現場開頁滑</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.tiktok.com/discover/%E5%8F%B0%E7%81%A3%E5%8E%B2%E5%AE%B3%E7%9A%84%E9%AB%AE%E5%9E%8B%E5%B8%AB" target="_blank"><div class="t">TikTok「台灣厲害的髮型師」聚合頁</div><div class="m"><span class="badge plat">TikTok</span><span class="badge live">現場開頁滑</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.youtube.com/@mymechanics" target="_blank"><div class="t">My Mechanics 修復職人頻道</div><div class="m"><span class="badge plat">YouTube</span><span class="badge views">360 萬訂閱</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.youtube.com/@CuttingEdgeEngineering" target="_blank"><div class="t">Cutting Edge Engineering 真工廠頻道</div><div class="m"><span class="badge plat">YouTube</span><span class="badge views">3 億總觀看</span></div><span class="arrow">↗</span></a>
+  </div>
+</section>
+
+<!-- ============ 延伸閱讀 ============ -->
+<section id="read">
+  <div class="sec-head"><span class="kick">Appendix — Data &amp; Reports</span><h2>📄 延伸閱讀（數據佐證用）</h2></div>
+  <div class="sec-note">課後給老師們的佐證資料，上課不用開。</div>
+  <div class="grid">
+    <a class="vid" href="https://www.rivaliq.com/blog/top-universities-tiktok/" target="_blank"><div class="t">FIU 官方 TikTok 單支 1,000 萬觀看案例</div><div class="m"><span class="badge plat">Rival IQ</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://resources.snydergroupinc.com/groupthink/9-successful-college-videos-on-tiktok" target="_blank"><div class="t">Clemson 一年 0→3.5 萬粉案例集</div><div class="m"><span class="badge plat">Snyder Group</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.woodfloorbusiness.com/business/social-media/article/15755704/viral-flooring-video-amasses-more-than-40-million-views" target="_blank"><div class="t">地板工人 Reel 4,000 萬觀看・99% 非粉絲</div><div class="m"><span class="badge plat">報導</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://bakersgas.com/blogs/weld-my-world/welding-on-tiktok-and-how-ordinary-welders-are-generating-a-massive-audience" target="_blank"><div class="t">#Welding 標籤 56 億觀看現象分析</div><div class="m"><span class="badge plat">報導</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://www.wbko.com/2026/04/16/glasgow-barber-builds-viral-following-with-haircut-transformations/" target="_blank"><div class="t">理髮師改造單支 5,000 萬觀看報導</div><div class="m"><span class="badge plat">報導</span></div><span class="arrow">↗</span></a>
+    <a class="vid" href="https://branding-c.com/media/operations/tiktok-university/" target="_blank"><div class="t">日本大學 TikTok 招生成功事例 5 選</div><div class="m"><span class="badge plat">日文報導</span></div><span class="arrow">↗</span></a>
+  </div>
+</section>
+
+<div class="divider"></div>
+<footer>PERFECT TREND 原創課程 ・ DIRECTED BY 雨群 YU CHUN</footer>
+</div>
+</body>
+</html>
